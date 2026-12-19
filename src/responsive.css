@@ -127,4 +127,5 @@ a.mock-tab { text-decoration: none; }
   color: rgba(244, 241, 232, 0.45); line-height: 1.6; }
 .mob-item-chev { display: grid; place-items: center; color: rgba(244, 241, 232, 0.3); }
 .mob-item-chev svg { width: 16px; height: 16px; }
-.mob-unit { margin-inline-start: 4px; font-size: 12px; font-weight: 400; color: rgba(244, 241, 232, 0.45); letter-spacing: 0; }
+.mob-unit { margin-inline-start: 4px; font-size: 12px; font-weight: 400; color: rgba(244, 241, 232, 0.45);
+  letter-spacing: 0; vertical-align: 9px; }
