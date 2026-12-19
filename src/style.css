@@ -988,3 +988,129 @@ body { background: var(--ds-page); }
 .mock-hadith.ticker-card .ticker-item { gap: 7px; }
 .ticker-track { height: 100%; }
 .ticker-item { height: 100%; flex: 0 0 100%; }
+
+/* live channel card */
+.live-card {
+  position: relative; display: flex; flex-direction: column;
+  padding: 14px 16px 13px; border-radius: 26px;
+  background: linear-gradient(150deg, rgba(216, 178, 106, 0.13), rgba(255, 255, 255, 0.035) 58%, rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(216, 178, 106, 0.17);
+  box-shadow: 0 20px 40px -28px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+.live-hit { position: absolute; inset: 0; border-radius: inherit; z-index: 1; }
+.live-head { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 10px; pointer-events: none; }
+.live-badge { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 500; color: #e8c98c; }
+.live-dot { width: 6px; height: 6px; border-radius: 50%; background: #e8c98c; box-shadow: 0 0 0 0 rgba(232, 201, 140, 0.55); animation: live-pulse 2.6s ease-out infinite; }
+@keyframes live-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(232, 201, 140, 0.5); }
+  70% { box-shadow: 0 0 0 7px rgba(232, 201, 140, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(232, 201, 140, 0); }
+}
+.live-kind { font-size: 10.5px; color: rgba(244, 241, 232, 0.5); padding: 2px 9px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.09); }
+.live-main { position: relative; z-index: 2; display: flex; align-items: center; gap: 12px; margin-top: 11px; pointer-events: none; }
+.live-tile {
+  flex: none; width: 46px; height: 46px; border-radius: 15px; display: grid; place-items: center;
+  font-size: 11px; font-weight: 600; color: #f0dcb4;
+  background:
+    radial-gradient(120% 90% at 30% 0%, rgba(216, 178, 106, 0.34), rgba(216, 178, 106, 0) 62%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(216, 178, 106, 0.26);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09);
+}
+.live-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+.live-name { font-size: 15px; font-weight: 600; line-height: 1.4; }
+.live-sub { font-size: 11px; color: rgba(244, 241, 232, 0.5); line-height: 1.5; }
+.live-play {
+  position: relative; z-index: 3; pointer-events: auto; flex: none;
+  width: 42px; height: 42px; border-radius: 50%; border: none; cursor: pointer;
+  display: grid; place-items: center; color: #241d0f;
+  background: linear-gradient(160deg, #f3dfb4, #d8b26a);
+  box-shadow: 0 12px 24px -14px rgba(216, 178, 106, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.live-play:hover { transform: translateY(-1px); }
+.live-play:active { transform: translateY(0) scale(0.97); }
+.live-play svg { width: 17px; height: 17px; }
+.live-play .i-pause { display: none; }
+.live-play.is-playing .i-play { display: none; }
+.live-play.is-playing .i-pause { display: block; }
+.live-play.is-playing { box-shadow: 0 0 0 4px rgba(216, 178, 106, 0.16), 0 12px 24px -14px rgba(216, 178, 106, 0.85); }
+.live-switch { position: relative; z-index: 3; display: flex; gap: 6px; margin-top: 12px; pointer-events: auto; }
+.live-chip {
+  flex: 1; font: inherit; font-size: 11px; line-height: 1; padding: 7px 0; border-radius: 999px; cursor: pointer;
+  background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.06); color: rgba(244, 241, 232, 0.6);
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+.live-chip:hover { color: rgba(244, 241, 232, 0.85); }
+.live-chip.is-on { background: rgba(216, 178, 106, 0.16); border-color: rgba(216, 178, 106, 0.34); color: #f0dcb4; }
+.live-card.is-static .live-dot { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .live-dot { animation: none; }
+  .live-play { transition: none; }
+}
+
+/* radio / channels screen */
+.radio-hero { gap: 13px; }
+.radio-hero-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.radio-hero-main { display: flex; align-items: center; gap: 14px; }
+.radio-tile {
+  flex: none; width: 58px; height: 58px; border-radius: 19px; display: grid; place-items: center;
+  font-size: 12px; font-weight: 600; color: #f0dcb4;
+  background:
+    radial-gradient(120% 90% at 30% 0%, rgba(216, 178, 106, 0.36), rgba(216, 178, 106, 0) 62%),
+    linear-gradient(160deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(216, 178, 106, 0.28);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+.radio-hero-text { min-width: 0; }
+.radio-hero-text h2 { font-size: 19px; font-weight: 600; line-height: 1.35; }
+.radio-hero-text p { margin-top: 4px; font-size: 12px; color: rgba(244, 241, 232, 0.5); }
+.radio-play { margin-inline-start: auto; width: 48px; height: 48px; }
+.radio-play svg { width: 19px; height: 19px; }
+.radio-wave { display: flex; align-items: flex-end; gap: 3px; height: 34px; opacity: 0.8; }
+.radio-wave span { flex: 1; height: 22%; border-radius: 2px; background: linear-gradient(180deg, #e8c98c, rgba(216, 178, 106, 0.18)); }
+.radio-wave span:nth-child(2n) { height: 52%; }
+.radio-wave span:nth-child(3n) { height: 84%; }
+.radio-wave span:nth-child(5n) { height: 34%; }
+.radio-wave span:nth-child(7n) { height: 66%; }
+.radio-hero-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 11px; color: rgba(244, 241, 232, 0.42); }
+.radio-hero-live { color: rgba(232, 201, 140, 0.8); }
+
+.radio-chans { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; flex: none; }
+.radio-chans .radio-row { padding: 13px 14px; border-radius: 22px; }
+.radio-chans .radio-row-tile { width: 46px; height: 46px; border-radius: 15px; font-size: 11px; }
+.radio-chans .radio-row-text b { font-size: 15px; }
+.radio-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; min-height: 0; }
+.radio-radios { flex: none; }
+.radio-list { gap: 8px; overflow-y: auto; }
+.radio-list-head { display: flex; align-items: center; justify-content: space-between; }
+.radio-list-head h2 { font-size: 14px; font-weight: 600; }
+.radio-list-head span { font-size: 11px; color: rgba(244, 241, 232, 0.4); }
+.radio-row { display: flex; align-items: center; gap: 11px; padding: 9px 10px; border-radius: 18px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.05); }
+.radio-row-tile {
+  flex: none; width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center;
+  font-size: 10px; font-weight: 600; color: #f0dcb4;
+  background: linear-gradient(160deg, rgba(216, 178, 106, 0.2), rgba(255, 255, 255, 0.04));
+  border: 1px solid rgba(216, 178, 106, 0.2);
+}
+.radio-row-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+.radio-row-text b { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.radio-row-text span { font-size: 10.5px; color: rgba(244, 241, 232, 0.45); }
+.radio-row-play {
+  flex: none; width: 30px; height: 30px; border-radius: 50%; cursor: pointer; display: grid; place-items: center;
+  background: rgba(216, 178, 106, 0.1); border: 1px solid rgba(216, 178, 106, 0.28); color: #f0dcb4;
+  transition: background 0.18s ease;
+}
+.radio-row-play:hover { background: rgba(216, 178, 106, 0.2); }
+.radio-row-play svg { width: 12px; height: 12px; }
+
+.mock-radio-hero { flex: none; padding: 13px 15px; border-radius: 24px;
+  background: linear-gradient(150deg, rgba(216, 178, 106, 0.13), rgba(255, 255, 255, 0.035) 58%, rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(216, 178, 106, 0.17);
+  box-shadow: 0 20px 40px -28px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.06); }
+.mock-radio-hero .radio-tile { width: 50px; height: 50px; border-radius: 16px; font-size: 11px; }
+.mock-radio-hero .radio-hero-text h2 { font-size: 16px; }
+.mock-radio-hero .radio-play { width: 44px; height: 44px; }
+.mock-radio-hero .radio-wave { height: 26px; }
+.radio-mob-list { display: flex; flex-direction: column; gap: 8px; }
+.radio-mob-list .radio-row { padding: 8px 10px; }

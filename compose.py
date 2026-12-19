@@ -22,7 +22,7 @@ pairs = [
     ('ramadan.html', mob_from_src('src/mob-ramadan.html')),
 ]
 
-SCRIPT = '<script src="./src/ticker.js"></script>\n'
+SCRIPT = '<script src="./src/ticker.js"></script>\n<script src="./src/live.js"></script>\n'
 
 for target, frag in pairs:
     s = io.open(target, encoding='utf-8').read()
@@ -44,6 +44,11 @@ for target, frag in pairs:
         s = s.replace(SCRIPT, block + SCRIPT, 1)
     else:
         s = s.replace('</body>', block + '</body>', 1)
+
+
+    if 'live.js' not in s:
+        s = s.replace('<script src="./src/ticker.js"></script>',
+                      '<script src="./src/ticker.js"></script>\n<script src="./src/live.js"></script>', 1)
 
     io.open(target, 'w', encoding='utf-8').write(s)
     print(target, 'ok', len(s), 'ticker.js' in s)
