@@ -31,8 +31,9 @@
   .item .open { margin-inline-start: auto; font-size: 11px; color: rgba(244,241,232,.28); text-decoration: none; padding: 2px 4px; }
   .item .open:hover { color: var(--gold); }
   .foot { margin-top: auto; font-size: 10.5px; line-height: 1.8; color: rgba(244,241,232,.3); }
-  main { position: relative; min-width: 0; background: #0b0e08; }
-  iframe { display: block; width: 100%; height: 100%; border: 0; }
+  main { position: relative; min-width: 0; background: #0b0e08; overflow: hidden; }
+  .stage-wrap { position: absolute; inset: 0; overflow: hidden; }
+  iframe { position: absolute; top: 0; right: 0; width: 1440px; height: 900px; border: 0; transform-origin: top right; }
   .hint { position: absolute; bottom: 8px; left: 12px; font-size: 10px; color: rgba(244,241,232,.2); }
 </style>
 </head>
@@ -70,11 +71,18 @@
     <p class="foot">لو الشاشة مش باينة كاملة، افتحها في تاب لوحدها من السهم ↗<br><br>شاشات تصميم ثابتة (مش تطبيق شغال). الأوقات والتاريخ للقاهرة، والنص القرآني من مصحف عثماني عبر alquran.cloud، والمواقيت من Aladhan.</p>
   </aside>
   <main>
-    <iframe id="stage" src="wird.html" title="الشاشة"></iframe>
+    <div class="stage-wrap" id="wrap"><iframe id="stage" src="wird.html" title="الشاشة"></iframe></div>
   </main>
 </div>
 <script>
   var stage = document.getElementById('stage');
+  var wrap = document.getElementById('wrap');
+  function fit() {
+    var s = Math.min(wrap.clientWidth / 1440, wrap.clientHeight / 900);
+    stage.style.transform = 'scale(' + s + ')';
+  }
+  window.addEventListener('resize', fit);
+  fit();
   document.querySelectorAll('.item').forEach(function (b) {
     b.addEventListener('click', function (e) {
       if (e.target.classList.contains('open')) return;
