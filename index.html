@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موك أب — تطبيق القرآن والمواقيت</title>
+<style>
+  :root { --gold: #e8c98c; --bg: #0b0e08; --ink: #f4f1e8; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink);
+    font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  @font-face { font-family: 'IBM Plex Sans Arabic'; src: url('./src/fonts/plex-400-arabic.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+  @font-face { font-family: 'IBM Plex Sans Arabic'; src: url('./src/fonts/plex-600-arabic.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+  .app { display: grid; grid-template-columns: 264px minmax(0, 1fr); height: 100%; }
+  aside { display: flex; flex-direction: column; gap: 14px; padding: 22px 18px; border-left: 1px solid rgba(255,255,255,.07);
+    background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01)); overflow-y: auto; }
+  .brand { display: flex; align-items: center; gap: 11px; }
+  .mark { width: 38px; height: 38px; border-radius: 13px; display: grid; place-items: center; color: var(--gold);
+    background: linear-gradient(150deg, rgba(216,178,106,.22), rgba(216,178,106,.06)); border: 1px solid rgba(216,178,106,.24); }
+  .brand b { font-size: 14px; font-weight: 600; }
+  .brand span { display: block; font-size: 11px; color: rgba(244,241,232,.42); margin-top: 2px; }
+  .group { display: flex; flex-direction: column; gap: 4px; }
+  .group > h2 { margin: 6px 0 2px; font-size: 10.5px; font-weight: 600; color: rgba(244,241,232,.32); }
+  .item { display: flex; align-items: center; gap: 8px; width: 100%; padding: 9px 11px; border: 0; border-radius: 12px;
+    background: transparent; color: rgba(244,241,232,.62); font: inherit; font-size: 13px; text-align: start; cursor: pointer; }
+  .item:hover { background: rgba(255,255,255,.045); color: rgba(244,241,232,.85); }
+  .item.is-on { color: #f0dcb4; background: linear-gradient(180deg, rgba(216,178,106,.16), rgba(216,178,106,.06));
+    box-shadow: inset 0 0 0 1px rgba(216,178,106,.16); font-weight: 600; }
+  .item .num { flex: none; width: 18px; font-size: 10px; color: rgba(244,241,232,.3); }
+  .item.is-on .num { color: rgba(232,201,140,.8); }
+  .item .open { margin-inline-start: auto; font-size: 11px; color: rgba(244,241,232,.28); text-decoration: none; padding: 2px 4px; }
+  .item .open:hover { color: var(--gold); }
+  .foot { margin-top: auto; font-size: 10.5px; line-height: 1.8; color: rgba(244,241,232,.3); }
+  main { position: relative; min-width: 0; background: #0b0e08; }
+  iframe { display: block; width: 100%; height: 100%; border: 0; }
+  .hint { position: absolute; bottom: 8px; left: 12px; font-size: 10px; color: rgba(244,241,232,.2); }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+      </span>
+      <div>
+        <b>موك أب التطبيق</b>
+        <span>القرآن · المواقيت · الورد</span>
+      </div>
+    </div>
+
+    <div class="group">
+      <h2>الموبايل</h2>
+      <button class="item" data-src="home.html"><span class="num">1</span>الرئيسية<a class="open" href="home.html" target="_blank" rel="noopener">↗</a></button>
+      <button class="item" data-src="sheet.html"><span class="num">2</span>ورد النهاردة (ورقة)<a class="open" href="sheet.html" target="_blank" rel="noopener">↗</a></button>
+    </div>
+
+    <div class="group">
+      <h2>الويب</h2>
+      <button class="item" data-src="desk-b.html"><span class="num">3</span>اتجاه ب — الرئيسية<a class="open" href="desk-b.html" target="_blank" rel="noopener">↗</a></button>
+      <button class="item is-on" data-src="wird.html"><span class="num">4</span>الورد — أكورديون<a class="open" href="wird.html" target="_blank" rel="noopener">↗</a></button>
+      <button class="item" data-src="wird-panel.html"><span class="num">5</span>الورد — بانل جانبي<a class="open" href="wird-panel.html" target="_blank" rel="noopener">↗</a></button>
+      <button class="item" data-src="times.html"><span class="num">6</span>المواقيت<a class="open" href="times.html" target="_blank" rel="noopener">↗</a></button>
+      <button class="item" data-src="quran.html"><span class="num">7</span>المصحف<a class="open" href="quran.html" target="_blank" rel="noopener">↗</a></button>
+      <button class="item" data-src="friday.html"><span class="num">8</span>يوم الجمعة<a class="open" href="friday.html" target="_blank" rel="noopener">↗</a></button>
+      <button class="item" data-src="ramadan.html"><span class="num">9</span>رمضان<a class="open" href="ramadan.html" target="_blank" rel="noopener">↗</a></button>
+      <button class="item" data-src="desk-a.html"><span class="num">10</span>اتجاه أ — عمود مركزي<a class="open" href="desk-a.html" target="_blank" rel="noopener">↗</a></button>
+    </div>
+
+    <p class="foot">لو الشاشة مش باينة كاملة، افتحها في تاب لوحدها من السهم ↗<br><br>شاشات تصميم ثابتة (مش تطبيق شغال). الأوقات والتاريخ للقاهرة، والنص القرآني من مصحف عثماني عبر alquran.cloud، والمواقيت من Aladhan.</p>
+  </aside>
+  <main>
+    <iframe id="stage" src="wird.html" title="الشاشة"></iframe>
+  </main>
+</div>
+<script>
+  var stage = document.getElementById('stage');
+  document.querySelectorAll('.item').forEach(function (b) {
+    b.addEventListener('click', function (e) {
+      if (e.target.classList.contains('open')) return;
+      document.querySelectorAll('.item').forEach(function (x) { x.classList.remove('is-on'); });
+      b.classList.add('is-on');
+      stage.src = b.dataset.src;
+    });
+  });
+</script>
+</body>
+</html>
