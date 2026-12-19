@@ -933,3 +933,51 @@ body { background: var(--ds-page); }
 .desk-b-main > .hero-sky { flex: none; }
 
 @media (min-width: 1025px) { .desk-b-main > .hero-sky .hero-sky-top { height: 152px; } }
+
+/* شريط الأحاديث المتحرك */
+.ticker-card { display: flex; flex-direction: column; min-height: 0; }
+.ticker { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.ticker-viewport { position: relative; height: 100%; overflow: hidden; }
+.ticker-track { display: flex; flex-direction: column; will-change: transform; }
+.ticker-item { display: flex; flex-direction: column; justify-content: center; gap: 10px; }
+.ticker-card.is-paused .ticker-item { opacity: 0.96; }
+.ticker-fade-top, .ticker-fade-bottom {
+  position: absolute; left: 0; right: 0; height: 26px; pointer-events: none; z-index: 2;
+}
+.ticker-fade-top { top: 0; background: linear-gradient(180deg, rgba(14, 17, 11, 0.9), rgba(14, 17, 11, 0)); }
+.ticker-fade-bottom { bottom: 0; background: linear-gradient(0deg, rgba(14, 17, 11, 0.9), rgba(14, 17, 11, 0)); }
+
+/* كارت القارئ */
+.desk-reciter {
+  display: flex; flex-direction: column; gap: 13px; padding: 17px 18px 16px; border-radius: 24px;
+  text-decoration: none; color: inherit; flex: none;
+  background: linear-gradient(160deg, rgba(216, 178, 106, 0.14), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(216, 178, 106, 0.18);
+  box-shadow: 0 24px 48px -34px rgba(0, 0, 0, 0.9);
+}
+.reciter-head { display: flex; align-items: center; justify-content: space-between; }
+.reciter-label { font-size: 10.5px; color: rgba(232, 201, 140, 0.85); }
+.reciter-open { font-size: 10.5px; color: rgba(244, 241, 232, 0.4); }
+.reciter-main { display: flex; align-items: center; gap: 13px; }
+.reciter-play {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  background: linear-gradient(180deg, #efd9a6, #d8b26a); color: #1b1608;
+  box-shadow: 0 12px 24px -14px rgba(216, 178, 106, 0.9);
+}
+.reciter-play svg { width: 15px; height: 15px; }
+.reciter-text { min-width: 0; }
+.reciter-text b { display: block; font-size: 15px; font-weight: 600; color: #f4f1e8; }
+.reciter-text span { display: block; margin-top: 3px; font-size: 11px; color: rgba(244, 241, 232, 0.45); }
+.reciter-bar { height: 4px; border-radius: 3px; background: rgba(255, 255, 255, 0.09); overflow: hidden; }
+.reciter-bar span { display: block; height: 100%; border-radius: 3px;
+  background: linear-gradient(270deg, #e8c98c, #c9a45b); box-shadow: 0 0 12px rgba(216, 178, 106, 0.5); }
+.reciter-meta { display: flex; justify-content: space-between; font-size: 10px; color: rgba(244, 241, 232, 0.38); }
+
+.mock-reciter { border-radius: 24px; padding: 14px 16px; gap: 10px; }
+.mock-reciter .reciter-text b { font-size: 14px; }
+.mock-reciter .reciter-play { width: 42px; height: 42px; }
+.mock-hadith.ticker-card { display: flex; flex-direction: column; gap: 9px; }
+.mock-hadith.ticker-card .ticker { height: 96px; flex: none; }
+.mock-hadith.ticker-card .ticker-item { gap: 7px; }
+.ticker-track { height: 100%; }
+.ticker-item { height: 100%; flex: 0 0 100%; }
