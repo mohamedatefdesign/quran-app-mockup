@@ -976,7 +976,14 @@ body { background: var(--ds-page); }
 .mock-reciter { border-radius: 24px; padding: 14px 16px; gap: 10px; }
 .mock-reciter .reciter-text b { font-size: 14px; }
 .mock-reciter .reciter-play { width: 42px; height: 42px; }
-.mock-hadith.ticker-card { display: flex; flex-direction: column; gap: 9px; }
+.mock-hadith.ticker-card {
+  display: flex; flex-direction: column; gap: 9px;
+  padding: 14px 16px 15px; border-radius: 24px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 20px 40px -30px rgba(0, 0, 0, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+.mock-hadith.ticker-card .desk-hadith-text { font-size: 17px; line-height: 1.9; }
 .mock-hadith.ticker-card .ticker { height: 96px; flex: none; }
 .mock-hadith.ticker-card .ticker-item { gap: 7px; }
 .ticker-track { height: 100%; }
