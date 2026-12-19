@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="./src/style.css">
+<link rel="stylesheet" href="./src/responsive.css">
 <style>html,body{margin:0;height:100%;overflow:hidden;background:#0b0e08}.desk-frame{width:100vw;height:100vh}</style>
 </head>
-<body><div class="desk-frame desk-b" dir="rtl" lang="ar">
+<body><div class="d-only desk-frame desk-b" dir="rtl" lang="ar">
     <div class="desk-atmo" aria-hidden="true"></div>
     <div class="desk-grain" aria-hidden="true"><svg><filter id="dg-q"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3"/></filter><rect width="100%" height="100%" filter="url(#dg-q)"/></svg></div>
 
@@ -107,5 +108,79 @@
         </aside>
       </div>
     </main>
-  </div></body>
+  </div>
+<div class="m-only" id="m-app">
+<div class="mock-frame mob-frame" dir="rtl" lang="ar">
+  <div class="mock-screen">
+    <div class="mock-atmo" aria-hidden="true"></div>
+    <div class="mock-grain" aria-hidden="true"><svg><filter id="grain-a"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3"/></filter><rect width="100%" height="100%" filter="url(#grain-a)"/></svg></div>
+    <div class="mock-island" aria-hidden="true"></div>
+    <div class="mock-status">
+      <span class="mock-clock"><bdi class="mock-num">9:41</bdi></span>
+      <span class="mock-status-icons" aria-hidden="true">
+        <svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="4.6" y="5" width="3" height="7" rx="1"/><rect x="9.2" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg>
+        <svg viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.4 4.2a9.6 9.6 0 0 1 13.2 0"/><path d="M4 7a6 6 0 0 1 8 0"/><circle cx="8" cy="10" r="1" fill="currentColor" stroke="none"/></svg>
+        <svg viewBox="0 0 26 12" fill="none"><rect x="0.6" y="0.6" width="21" height="10.8" rx="3.2" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.1"/><rect x="2.4" y="2.4" width="15" height="7.2" rx="1.8" fill="currentColor"/><path d="M23.6 4.2v3.6a2.2 2.2 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.5"/></svg>
+      </span>
+    </div>
+
+    <div class="mock-body">
+      <header class="mock-head">
+        <div class="mock-head-text">
+          <h1 class="mob-title">المصحف</h1>
+          <p class="mob-sub">الجزء <bdi class="mock-num">29</bdi> من <bdi class="mock-num">30</bdi> · سورة الملك · مكية · <bdi class="mock-num">30</bdi> آية</p>
+        </div>
+        <span class="mock-icon-btn" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5h10a1 1 0 0 1 1 1v14l-6-3.6L6 19.5v-14a1 1 0 0 1 1-1z"/></svg></span>
+      </header>
+
+      <div class="mob-chips">
+        <span class="mob-chip is-on">الملك</span><span class="mob-chip">القلم</span><span class="mob-chip">الحاقة</span><span class="mob-chip">المعارج</span><span class="mob-chip">نوح</span><span class="mob-chip">الجن</span><span class="mob-chip">كل السور</span>
+      </div>
+
+      <section class="mob-reader">
+        <div class="mob-basmala">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+        <p class="mob-ayah">وَأَسِرُّوا۟ قَوْلَكُمْ أَوِ ٱجْهَرُوا۟ بِهِۦٓ ۖ إِنَّهُۥ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ <span class="mob-ayah-num">١٣</span></p>
+        <p class="mob-ayah">أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ <span class="mob-ayah-num">١٤</span></p>
+        <p class="mob-ayah">هُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ ذَلُولًۭا فَٱمْشُوا۟ فِى مَنَاكِبِهَا وَكُلُوا۟ مِن رِّزْقِهِۦ ۖ وَإِلَيْهِ ٱلنُّشُورُ <span class="mob-ayah-num">١٥</span></p>
+        <p class="mob-ayah">ءَأَمِنتُم مَّن فِى ٱلسَّمَآءِ أَن يَخْسِفَ بِكُمُ ٱلْأَرْضَ فَإِذَا هِىَ تَمُورُ <span class="mob-ayah-num">١٦</span></p>
+        <div class="mob-cut">هنا ينتهي ورد النهاردة · <bdi class="mock-num">20</bdi> من <bdi class="mock-num">20</bdi></div>
+        <p class="mob-ayah">أَمَّنْ هَٰذَا ٱلَّذِى هُوَ جُندٌۭ لَّكُمْ يَنصُرُكُم مِّن دُونِ ٱلرَّحْمَٰنِ ۚ إِنِ ٱلْكَٰفِرُونَ إِلَّا فِى غُرُورٍ <span class="mob-ayah-num">٢٠</span></p>
+        <p class="mob-ayah">أَمَّنْ هَٰذَا ٱلَّذِى يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُۥ ۚ بَل لَّجُّوا۟ فِى عُتُوٍّۢ وَنُفُورٍ <span class="mob-ayah-num">٢١</span></p>
+      </section>
+
+      <div class="mob-prog">
+        <div class="mob-prog-top"><span>ورد النهاردة</span><span><bdi class="mock-num">20</bdi> من <bdi class="mock-num">20</bdi> · خلص</span></div>
+        <div class="mob-prog-bar"><span style="width:100%"></span></div>
+      </div>
+
+      <div class="mob-cta">كمّل السورة</div>
+      <p class="mob-note">النص من مصحف عثماني عبر alquran.cloud · حجم الخط بيتظبط من الإعدادات.</p>
+    </div>
+    <nav class="mock-tabs">
+      <a class="mock-tab" href="desk-b.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.6 12 4l8 6.6V19a1.4 1.4 0 0 1-1.4 1.4h-3.3v-5.6H8.7v5.6H5.4A1.4 1.4 0 0 1 4 19z"/></svg></span>
+        <span class="mock-tab-label">الرئيسية</span>
+      </a>
+      <a class="mock-tab is-active" href="quran.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.2 5.2 7.6 4.6 4 4.8v13c3.6-.2 6.2.4 8 1.7 1.8-1.3 4.4-1.9 8-1.7v-13c-3.6-.2-6.2.4-8 1.7z"/><path d="M12 6.5v13"/></svg></span>
+        <span class="mock-tab-label">القرآن</span>
+      </a>
+      <a class="mock-tab" href="wird.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8" stroke-opacity="0.4"/><path d="M12 4a8 8 0 0 1 8 8"/></svg></span>
+        <span class="mock-tab-label">الورد</span>
+      </a>
+      <a class="mock-tab" href="times.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.6V12l3 1.8"/></svg></span>
+        <span class="mock-tab-label">المواقيت</span>
+      </a>
+      <a class="mock-tab" href="more.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg></span>
+        <span class="mock-tab-label">المزيد</span>
+      </a>
+    </nav>
+    <div class="mock-home-bar" aria-hidden="true"></div>
+  </div>
+</div>
+</div>
+</body>
 </html>

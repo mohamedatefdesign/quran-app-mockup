@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المزيد — موك أب التطبيق</title>
+<link rel="stylesheet" href="./src/style.css">
+<link rel="stylesheet" href="./src/responsive.css">
+<style>
+html, body { margin: 0; background: #0b0e08; }
+body { display: flex; justify-content: center; align-items: flex-start; padding: 22px 0;
+  font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; color: #f4f1e8; }
+@media (max-width: 1024px) {
+  body { padding: 0; display: block; }
+  .mock-frame { width: 100vw; height: 100dvh; border-radius: 0; box-shadow: none; }
+  .mock-island, .mock-home-bar { display: none; }
+  .mock-status { visibility: hidden; }
+  .mock-body { overflow-y: auto; }
+}
+</style>
+</head>
+<body>
+<div class="mock-frame mob-frame" dir="rtl" lang="ar">
+  <div class="mock-screen">
+    <div class="mock-atmo" aria-hidden="true"></div>
+    <div class="mock-grain" aria-hidden="true"><svg><filter id="grain-a"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3"/></filter><rect width="100%" height="100%" filter="url(#grain-a)"/></svg></div>
+    <div class="mock-island" aria-hidden="true"></div>
+    <div class="mock-status">
+      <span class="mock-clock"><bdi class="mock-num">9:41</bdi></span>
+      <span class="mock-status-icons" aria-hidden="true">
+        <svg viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="7.5" width="3" height="4.5" rx="1"/><rect x="4.6" y="5" width="3" height="7" rx="1"/><rect x="9.2" y="2.5" width="3" height="9.5" rx="1"/><rect x="13.8" y="0" width="3" height="12" rx="1"/></svg>
+        <svg viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M1.4 4.2a9.6 9.6 0 0 1 13.2 0"/><path d="M4 7a6 6 0 0 1 8 0"/><circle cx="8" cy="10" r="1" fill="currentColor" stroke="none"/></svg>
+        <svg viewBox="0 0 26 12" fill="none"><rect x="0.6" y="0.6" width="21" height="10.8" rx="3.2" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.1"/><rect x="2.4" y="2.4" width="15" height="7.2" rx="1.8" fill="currentColor"/><path d="M23.6 4.2v3.6a2.2 2.2 0 0 0 0-3.6z" fill="currentColor" fill-opacity="0.5"/></svg>
+      </span>
+    </div>
+
+    <div class="mock-body">
+      <header class="mock-head">
+        <div class="mock-head-text">
+          <h1 class="mob-title">المزيد</h1>
+          <p class="mob-sub">المناسبات والأقسام التانية</p>
+        </div>
+      </header>
+
+      <div class="mob-sect"><h2>المناسبات</h2><span>بتظهر في وقتها</span></div>
+      <div class="mob-list">
+        <a class="mob-item" href="friday.html">
+          <span class="mob-item-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-6.2c0-2.6 3.1-3.6 3.1-6.1 0-1.2-.9-2-.9-2s3.9.6 3.9 3.4c0 1.4-1.1 2.1-1.1 3.4"/><path d="M3 20h18"/><path d="M15 20v-4.6a3 3 0 0 1 6 0V20"/></svg></span>
+          <span class="mob-item-text"><b>يوم الجمعة</b><i>خطة الجمعة · ٧ محطات · الخطبة ١١:٥٥ ص</i></span>
+          <span class="mob-item-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg></span>
+        </a>
+        <a class="mob-item" href="ramadan.html">
+          <span class="mob-item-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></span>
+          <span class="mob-item-text"><b>رمضان</b><i>ليلة ٢٧ · الإمساك ٤:٤٠ ص · التراويح</i></span>
+          <span class="mob-item-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg></span>
+        </a>
+      </div>
+
+      <div class="mob-sect"><h2>أقسام</h2><span></span></div>
+      <div class="mob-list">
+        <a class="mob-item" href="#">
+          <span class="mob-item-ico"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="4.6" r="1.5"/><circle cx="17.2" cy="6.8" r="1.5"/><circle cx="19.4" cy="12" r="1.5"/><circle cx="17.2" cy="17.2" r="1.5"/><circle cx="12" cy="19.4" r="1.5"/><circle cx="6.8" cy="17.2" r="1.5"/><circle cx="4.6" cy="12" r="1.5"/><circle cx="6.8" cy="6.8" r="1.5"/><circle cx="12" cy="12" r="1.6"/></svg></span>
+          <span class="mob-item-text"><b>الأذكار</b><i>الصباح والمساء · أذكار النوم · بعد الصلاة</i></span>
+          <span class="mob-item-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg></span>
+        </a>
+        <a class="mob-item" href="#">
+          <span class="mob-item-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="2"/><path d="M8.2 8.2a5.4 5.4 0 0 0 0 7.6M15.8 15.8a5.4 5.4 0 0 0 0-7.6"/><path d="M5.4 5.4a9.4 9.4 0 0 0 0 13.2M18.6 18.6a9.4 9.4 0 0 0 0-13.2"/></svg></span>
+          <span class="mob-item-text"><b>الراديو</b><i>قرآن مكة والمدينة · بث مباشر</i></span>
+          <span class="mob-item-chev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5 9 12l5.5 5.5"/></svg></span>
+        </a>
+      </div>
+
+      <p class="mob-note">المناسبات زي يوم الجمعة ورمضان بتفضل هنا بدل ما تاخد تاب في البار — والبار خمس تابات بس.</p>
+    </div>
+    <nav class="mock-tabs">
+      <a class="mock-tab" href="desk-b.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.6 12 4l8 6.6V19a1.4 1.4 0 0 1-1.4 1.4h-3.3v-5.6H8.7v5.6H5.4A1.4 1.4 0 0 1 4 19z"/></svg></span>
+        <span class="mock-tab-label">الرئيسية</span>
+      </a>
+      <a class="mock-tab" href="quran.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.2 5.2 7.6 4.6 4 4.8v13c3.6-.2 6.2.4 8 1.7 1.8-1.3 4.4-1.9 8-1.7v-13c-3.6-.2-6.2.4-8 1.7z"/><path d="M12 6.5v13"/></svg></span>
+        <span class="mock-tab-label">القرآن</span>
+      </a>
+      <a class="mock-tab" href="wird.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8" stroke-opacity="0.4"/><path d="M12 4a8 8 0 0 1 8 8"/></svg></span>
+        <span class="mock-tab-label">الورد</span>
+      </a>
+      <a class="mock-tab" href="times.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4"/><path d="M12 7.6V12l3 1.8"/></svg></span>
+        <span class="mock-tab-label">المواقيت</span>
+      </a>
+      <a class="mock-tab is-active" href="more.html">
+        <span class="mock-tab-icon"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/></svg></span>
+        <span class="mock-tab-label">المزيد</span>
+      </a>
+    </nav>
+    <div class="mock-home-bar" aria-hidden="true"></div>
+  </div>
+</div>
+
+</body>
+</html>
